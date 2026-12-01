@@ -209,8 +209,16 @@ nav {
 }
 
 .feature-icon {
-  font-size: 48px;
+  width: 44px;
+  height: 44px;
   margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.feature-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
 .feature-card h3 {
